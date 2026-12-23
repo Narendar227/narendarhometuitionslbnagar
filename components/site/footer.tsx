@@ -1,7 +1,8 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { MapPin, MessageCircle, Phone } from 'lucide-react'
-import { LOCATION, PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL } from './site-data'
+import { MapPin } from 'lucide-react'
+import { LOCATION, PHONE_DISPLAY, WHATSAPP_URL } from './site-data'
+import { WhatsAppIcon } from './whatsapp-icon'
 
 const QUICK_LINKS = [
   { label: 'Home', href: '/' },
@@ -39,10 +40,10 @@ export function Footer() {
             <span className="inline-flex w-fit rounded-2xl bg-brand-foreground p-2">
               <Image
                 src="/images/narendar-logo.png"
-                alt="Narendar Home Tuitions"
-                width={150}
-                height={150}
-                className="h-14 w-auto"
+                alt="Narendar Home Tuitions LB Nagar"
+                width={240}
+                height={160}
+                className="h-12 w-auto sm:h-14"
               />
             </span>
             <p className="max-w-xs text-sm leading-relaxed text-brand-foreground/75">
@@ -90,25 +91,22 @@ export function Footer() {
           <div>
             <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-gold">Areas</h3>
             <ul className="mb-5 flex flex-col gap-2.5">
-              {AREAS.map((area) => (
-                <li key={area} className="flex items-center gap-2 text-sm text-brand-foreground/75">
+              {AREAS.map((area, index) => (
+                <li key={`${area}-${index}`} className="flex items-center gap-2 text-sm text-brand-foreground/75">
                   <MapPin className="size-3.5 text-gold" />
                   {area}
                 </li>
               ))}
             </ul>
             <div className="flex flex-col gap-2">
-              <a href={PHONE_TEL} className="flex items-center gap-2 text-sm font-medium hover:text-gold">
-                <Phone className="size-4 text-gold" />
-                {PHONE_DISPLAY}
-              </a>
+              <p className="text-sm text-brand-foreground/75">{PHONE_DISPLAY}</p>
               <a
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-sm font-medium hover:text-gold"
               >
-                <MessageCircle className="size-4 text-gold" />
+                <WhatsAppIcon className="size-4 text-gold" />
                 WhatsApp us
               </a>
               <p className="flex items-center gap-2 text-sm text-brand-foreground/75">

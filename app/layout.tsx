@@ -54,9 +54,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: '/images/narendar-logo.png',
-        width: 1200,
-        height: 1200,
-        alt: 'Narendar Home Tuitions logo',
+        width: 1536,
+        height: 1024,
+        alt: 'Narendar Home Tuitions LB Nagar logo',
       },
     ],
   },
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#053067',
+  themeColor: '#0B2D5B',
   width: 'device-width',
   initialScale: 1,
 }
@@ -88,7 +88,7 @@ const jsonLd = {
   name: 'Narendar Home Tuitions',
   image: `${siteUrl}/images/narendar-logo.png`,
   url: siteUrl,
-  telephone: '+91-6302267422',
+  telephone: '+91-6304079622',
   slogan: 'Learn Today, Lead Tomorrow',
   description:
     'Home tuition enquiries for families in LB Nagar, Hyderabad, including nearby east Hyderabad neighborhoods.',
@@ -133,7 +133,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${plusJakarta.variable} ${fraunces.variable} bg-background`}>
+    <html lang="en" className={`light ${plusJakarta.variable} ${fraunces.variable} bg-background`}>
       <body className="font-sans antialiased">
         <script
           type="application/ld+json"
